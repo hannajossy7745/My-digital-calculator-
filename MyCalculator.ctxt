@@ -1,0 +1,8 @@
+#BlueJ class context
+comment0.target=MyCalculator
+comment0.text=\n\ This\ is\ a\ javaFx\ program\ which\ is\ a\ fully\ functioning\ calculator\ \n\ which\ has\ three\ diffrent\ grades\ namely-\ grade\ 4,\ grade\ 5\ and\ grade\ 6\ \n\ @author\ -\ Hanna\ Susan\ Jossy\ \n\ @date\ -\ 10.02.25\n\ @version\ -\ Assignment\ 3\ \n
+comment1.params=primaryStage
+comment1.target=void\ start(javafx.stage.Stage)
+comment2.params=args
+comment2.target=void\ main(java.lang.String[])
+numComments=3
